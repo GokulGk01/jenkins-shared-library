@@ -2,7 +2,7 @@ def call(tag) {
 
   sh """
 
-  git clone https://github.com/<user>/gitops-repo.git
+  git clone https://github.com/GokulGk01/gitops-repo.git
 
   cd gitops-repo
 
